@@ -1,0 +1,11 @@
+name,description,price,stockQuantity,category,imageUrl
+"iPhone 16 Pro","Latest iPhone with amazing features and advanced camera system",1099.99,50,"Electronics","https://placehold.co/600x400"
+"MacBook Pro 14","Powerful laptop for professionals with M3 chip",1999.99,30,"Electronics","https://placehold.co/600x400"
+"Nike Air Max 270","Comfortable running shoes with excellent cushioning",129.99,100,"Sports","https://placehold.co/600x400"
+"Samsung 4K Smart TV","55-inch 4K Ultra HD Smart TV with HDR",799.99,25,"Electronics","https://placehold.co/600x400"
+"Coffee Maker","Programmable coffee maker with thermal carafe",89.99,75,"Home & Kitchen","https://placehold.co/600x400"
+"Wireless Headphones","Noise cancelling wireless headphones with 30-hour battery",199.99,60,"Electronics","https://placehold.co/600x400"
+"Yoga Mat","Premium non-slip yoga mat for home workouts",29.99,200,"Sports","https://placehold.co/600x400"
+"Blender","High-speed blender for smoothies and food processing",79.99,45,"Home & Kitchen","https://placehold.co/600x400"
+"Gaming Mouse","RGB gaming mouse with adjustable DPI",59.99,80,"Electronics","https://placehold.co/600x400"
+"Backpack","Waterproof laptop backpack with USB charging port",49.99,120,"Fashion","https://placehold.co/600x400" 
